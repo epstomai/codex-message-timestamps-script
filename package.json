@@ -1,0 +1,10 @@
+{
+  "name": "codex-message-timestamps-script",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test tests/codex-message-timestamps.test.js",
+    "check:index": "node -e \"JSON.parse(require('fs').readFileSync('index.json','utf8'))\""
+  }
+}

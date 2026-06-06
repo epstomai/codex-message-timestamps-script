@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "updated_at": "2026-06-07T00:00:00.000Z",
+  "scripts": [
+    {
+      "id": "codex-message-timestamps",
+      "name": "Codex Message Timestamps",
+      "description": "在 Codex 对话中显示用户消息发送时间和 Codex 回复完成时间。",
+      "version": "0.1.0-local",
+      "author": "epstomai",
+      "tags": ["codex", "timestamps", "messages", "ux"],
+      "homepage": "https://github.com/epstomai/codex-message-timestamps-script",
+      "script_url": "https://raw.githubusercontent.com/epstomai/codex-message-timestamps-script/main/scripts/codex-message-timestamps.js",
+      "sha256": "5af4a82c3e678571a10c76e9b3580d83f1c9d2e0049dce8a61b162417f566595"
+    }
+  ]
+}
